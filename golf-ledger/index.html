@@ -567,6 +567,7 @@
     cursor: pointer;
     transition: background 0.15s, color 0.15s;
     -webkit-tap-highlight-color: transparent;
+    white-space: nowrap;
   }
   .view-tab:hover { color: var(--forest-deep); }
   .view-tab[aria-selected="true"] {
@@ -712,7 +713,7 @@
   <!-- MASTHEAD -->
   <header class="masthead">
     <h1>Dan's Golf <em>Ledger</em></h1>
-    <p class="tagline" id="tagline" data-played="" data-wishlist="Courses still to play. Added as they catch the eye; moved to the ledger once the round is in the books."></p>
+    <p class="tagline" id="tagline" data-played="" data-wishlist="Courses still to play. Added as they catch the eye; moved to the ledger once the round is in the books." data-lessons="From the rounds. Newest first."></p>
   </header>
 
   <!-- VIEW TABS -->
@@ -720,6 +721,7 @@
     <div class="view-tabs-inner" role="tablist" aria-label="Ledger view">
       <button class="view-tab" role="tab" id="tab-played" aria-controls="panel-played" aria-selected="true" data-view="played">Played<span class="view-count">66</span></button>
       <button class="view-tab" role="tab" id="tab-wishlist" aria-controls="panel-wishlist" aria-selected="false" tabindex="-1" data-view="wishlist">Wish List<span class="view-count" id="wish-count">2</span></button>
+      <button class="view-tab" role="tab" id="tab-lessons" aria-controls="panel-lessons" aria-selected="false" tabindex="-1" data-view="lessons">Golf Lessons<span class="view-count" id="lesson-tab-count">2</span></button>
     </div>
   </div>
 
@@ -831,7 +833,6 @@
     <a href="#quality">II · Quality</a>
     <a href="#runofmill">III · Run of the Mill</a>
     <a href="#munis">IV · Cheap Munis</a>
-    <a href="#lessons">Golf lessons</a>
   </nav>
 
   <!-- ===== TIER I: SPECIAL ===== -->
@@ -1353,47 +1354,6 @@
     </div>
   </section>
 
-  <!-- ===== GOLF LESSONS ===== -->
-  <section class="lessons" id="lessons">
-    <div class="tier-header">
-      <h2 class="tier-title">Golf lessons</h2>
-      <div class="tier-count" id="lesson-count">5 lessons</div>
-    </div>
-    <p class="tier-desc">Newest first.</p>
-
-    <div class="lesson-list">
-      <article class="lesson">
-        <div class="lesson-title">Fairway bunker: take the sand wedge and just get it back in play.</div>
-        <p class="lesson-why">On the par-5 15th, the easiest hole, a pitching wedge from a fairway bunker took 3 shots to get out and led to an 8.</p>
-        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
-      </article>
-
-      <article class="lesson">
-        <div class="lesson-title">Sand is the biggest leak.</div>
-        <p class="lesson-why">No up-and-downs from 9 bunker shots across two rounds; holes with sand on Nov 28 cost 9 strokes over par.</p>
-        <div class="lesson-source">Corica South, Blue tees · Nov 22 and 28, 2026</div>
-      </article>
-
-      <article class="lesson">
-        <div class="lesson-title">Aim for the middle of the green.</div>
-        <p class="lesson-why">GIR is around 20%, so keeping approaches out of the greenside bunkers saves strokes.</p>
-        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
-      </article>
-
-      <article class="lesson">
-        <div class="lesson-title">Lag putt the 18th at Corica South.</div>
-        <p class="lesson-why">3-putted the 18th in both rounds: a 7, then a 6.</p>
-        <div class="lesson-source">Corica South, Blue tees · Nov 22 and 28, 2026</div>
-      </article>
-
-      <article class="lesson">
-        <div class="lesson-title">Keep the tee ball in play; it's working.</div>
-        <p class="lesson-why">71% fairways, no misses left, no penalties. The round went from 99 to 91 against the week before, with 8 pars instead of 3.</p>
-        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
-      </article>
-    </div>
-  </section>
-
   </div>
   <!-- /PANEL: PLAYED -->
 
@@ -1510,6 +1470,38 @@
   </div>
   <!-- /PANEL: WISH LIST -->
 
+  <!-- ===== PANEL: LESSONS ===== -->
+  <div class="view-panel" id="panel-lessons" role="tabpanel" aria-labelledby="tab-lessons" hidden>
+
+    <!--
+      TO ADD A LESSON: copy one <article class="lesson"> block below and paste it at the top of the list.
+      The tab count updates automatically.
+    -->
+    <section class="lessons">
+      <div class="tier-header">
+        <h2 class="tier-title">Golf lessons</h2>
+        <div class="tier-count" id="lesson-count">2 lessons</div>
+      </div>
+      <p class="tier-desc">Newest first.</p>
+
+      <div class="lesson-list">
+        <article class="lesson">
+          <div class="lesson-title">Fairway bunker: take the sand wedge and just get it back in play.</div>
+          <p class="lesson-why">On the par-5 15th, the easiest hole, a pitching wedge from a fairway bunker took 3 shots to get out and led to an 8.</p>
+          <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-title">Aim for the middle of the green.</div>
+          <p class="lesson-why">GIR is around 20%, so keeping approaches out of the greenside bunkers saves strokes.</p>
+          <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
+        </article>
+      </div>
+    </section>
+
+  </div>
+  <!-- /PANEL: LESSONS -->
+
   <!-- COLOPHON -->
   <div class="colophon">
     Compiled from Golfshot scorecards, Golf Digest 2025–26 rankings, and Golfweek's Best lists ·
@@ -1531,7 +1523,8 @@
   var played = document.querySelectorAll('#panel-played .course').length;
   document.querySelector('#tab-played .view-count').textContent = played;
   // Lesson count derives from the list, so adding an article is the only edit needed.
-  var lessons = document.querySelectorAll('#lessons .lesson').length;
+  var lessons = document.querySelectorAll('#panel-lessons .lesson').length;
+  document.getElementById('lesson-tab-count').textContent = lessons;
   var lessonCount = document.getElementById('lesson-count');
   if (lessonCount) lessonCount.textContent = lessons + (lessons === 1 ? ' lesson' : ' lessons');
   document.getElementById('wish-stat-courses').textContent = cards.length;
@@ -1545,7 +1538,7 @@
       document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     });
     tagline.textContent = tagline.dataset[view];
-    if (push) history.replaceState(null, '', view === 'wishlist' ? '#wishlist' : location.pathname + location.search);
+    if (push) history.replaceState(null, '', view === 'played' ? location.pathname + location.search : '#' + view);
   }
   tabs.forEach(function (t, i) {
     t.addEventListener('click', function () { show(t.dataset.view, true); });
@@ -1556,9 +1549,12 @@
       }
     });
   });
-  function fromHash() { show(location.hash === '#wishlist' ? 'wishlist' : 'played', false); }
+  function fromHash() {
+    var h = location.hash;
+    show(h === '#wishlist' ? 'wishlist' : h === '#lessons' ? 'lessons' : 'played', false);
+  }
   window.addEventListener('hashchange', fromHash);
-  if (location.hash === '#wishlist') fromHash();
+  if (location.hash === '#wishlist' || location.hash === '#lessons') fromHash();
 })();
 </script>
 </body>
