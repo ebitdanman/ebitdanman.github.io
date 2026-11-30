@@ -639,6 +639,42 @@
   .wish-facts a { color: var(--forest); text-decoration-color: var(--brass); text-underline-offset: 2px; }
   .wish-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
 
+  /* ===== GOLF LESSONS ===== */
+  .lessons {
+    margin-bottom: 70px;
+    scroll-margin-top: 20px;
+  }
+  .lesson-list {
+    display: flex;
+    flex-direction: column;
+  }
+  .lesson {
+    padding: 22px 4px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .lesson-title {
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--forest-deep);
+    line-height: 1.35;
+    margin-bottom: 6px;
+  }
+  .lesson-why {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  .lesson-source {
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--ink-faint);
+    font-weight: 400;
+  }
+
   /* ===== RESPONSIVE ===== */
   @media (max-width: 720px) {
     .container { padding: 30px 20px 60px; }
@@ -795,6 +831,7 @@
     <a href="#quality">II · Quality</a>
     <a href="#runofmill">III · Run of the Mill</a>
     <a href="#munis">IV · Cheap Munis</a>
+    <a href="#lessons">Golf lessons</a>
   </nav>
 
   <!-- ===== TIER I: SPECIAL ===== -->
@@ -1316,6 +1353,47 @@
     </div>
   </section>
 
+  <!-- ===== GOLF LESSONS ===== -->
+  <section class="lessons" id="lessons">
+    <div class="tier-header">
+      <h2 class="tier-title">Golf lessons</h2>
+      <div class="tier-count" id="lesson-count">5 lessons</div>
+    </div>
+    <p class="tier-desc">Newest first.</p>
+
+    <div class="lesson-list">
+      <article class="lesson">
+        <div class="lesson-title">Fairway bunker: take the sand wedge and just get it back in play.</div>
+        <p class="lesson-why">On the par-5 15th, the easiest hole, a pitching wedge from a fairway bunker took 3 shots to get out and led to an 8.</p>
+        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-title">Sand is the biggest leak.</div>
+        <p class="lesson-why">No up-and-downs from 9 bunker shots across two rounds; holes with sand on Nov 28 cost 9 strokes over par.</p>
+        <div class="lesson-source">Corica South, Blue tees · Nov 22 and 28, 2026</div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-title">Aim for the middle of the green.</div>
+        <p class="lesson-why">GIR is around 20%, so keeping approaches out of the greenside bunkers saves strokes.</p>
+        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-title">Lag putt the 18th at Corica South.</div>
+        <p class="lesson-why">3-putted the 18th in both rounds: a 7, then a 6.</p>
+        <div class="lesson-source">Corica South, Blue tees · Nov 22 and 28, 2026</div>
+      </article>
+
+      <article class="lesson">
+        <div class="lesson-title">Keep the tee ball in play; it's working.</div>
+        <p class="lesson-why">71% fairways, no misses left, no penalties. The round went from 99 to 91 against the week before, with 8 pars instead of 3.</p>
+        <div class="lesson-source">Corica South, Blue tees · Nov 28, 2026</div>
+      </article>
+    </div>
+  </section>
+
   </div>
   <!-- /PANEL: PLAYED -->
 
@@ -1436,7 +1514,7 @@
   <div class="colophon">
     Compiled from Golfshot scorecards, Golf Digest 2025–26 rankings, and Golfweek's Best lists ·
     Set in Inter and Lora ·
-    Last revised November 28, 2026
+    Last revised November 29, 2026
   </div>
 
 </div>
@@ -1452,6 +1530,10 @@
   document.getElementById('wish-count').textContent = cards.length;
   var played = document.querySelectorAll('#panel-played .course').length;
   document.querySelector('#tab-played .view-count').textContent = played;
+  // Lesson count derives from the list, so adding an article is the only edit needed.
+  var lessons = document.querySelectorAll('#lessons .lesson').length;
+  var lessonCount = document.getElementById('lesson-count');
+  if (lessonCount) lessonCount.textContent = lessons + (lessons === 1 ? ' lesson' : ' lessons');
   document.getElementById('wish-stat-courses').textContent = cards.length;
   document.getElementById('wish-stat-countries').textContent = Object.keys(countries).length;
 
