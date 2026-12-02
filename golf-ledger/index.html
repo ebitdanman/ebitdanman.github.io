@@ -688,7 +688,11 @@
   .inv-name { font-size: 1rem; font-weight: 600; color: var(--forest-deep); line-height: 1.3; margin-bottom: 4px; }
   .inv-detail { font-size: 13px; color: var(--ink-soft); line-height: 1.4; margin-bottom: 6px; }
   .inv-meta { font-size: 12.5px; color: var(--ink-faint); line-height: 1.4; }
-  .inv-price { font-size: 14px; font-weight: 600; color: var(--forest); margin-top: 8px; }
+  .inv-price { font-size: 14px; font-weight: 600; color: var(--forest); margin-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .inv-status { font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 999px; }
+  .inv-status.on { background: #e3efe6; color: #1f6b3a; }
+  .inv-status.off { background: #ebebe9; color: #6f6f6b; }
+  .inv-inactive .inv-img img { filter: grayscale(0.6); opacity: 0.75; }
   @media (max-width: 720px) {
     .inv-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .inv-body { padding: 10px 12px 12px; }
@@ -742,7 +746,7 @@
       <button class="view-tab" role="tab" id="tab-played" aria-controls="panel-played" aria-selected="true" data-view="played">Played<span class="view-count">66</span></button>
       <button class="view-tab" role="tab" id="tab-wishlist" aria-controls="panel-wishlist" aria-selected="false" tabindex="-1" data-view="wishlist">Wish List<span class="view-count" id="wish-count">2</span></button>
       <button class="view-tab" role="tab" id="tab-lessons" aria-controls="panel-lessons" aria-selected="false" tabindex="-1" data-view="lessons">Golf Lessons<span class="view-count" id="lesson-tab-count">2</span></button>
-      <button class="view-tab" role="tab" id="tab-inventory" aria-controls="panel-inventory" aria-selected="false" tabindex="-1" data-view="inventory">Inventory<span class="view-count" id="inv-tab-count">26</span></button>
+      <button class="view-tab" role="tab" id="tab-inventory" aria-controls="panel-inventory" aria-selected="false" tabindex="-1" data-view="inventory">Inventory<span class="view-count" id="inv-tab-count">27</span></button>
     </div>
   </div>
 
@@ -1526,85 +1530,22 @@
   <!-- ===== PANEL: INVENTORY ===== -->
   <div class="view-panel" id="panel-inventory" role="tabpanel" aria-labelledby="tab-inventory" hidden>
     <div class="stats stats-2">
-      <div class="stat"><div class="stat-number" id="inv-stat-units">26</div><div class="stat-label">Items</div></div>
-      <div class="stat"><div class="stat-number">$3,100.95</div><div class="stat-label">Spent, before tax</div></div>
+      <div class="stat"><div class="stat-number" id="inv-stat-units">27</div><div class="stat-label">Items</div></div>
+      <div class="stat"><div class="stat-number">$3,132.12</div><div class="stat-label">Spent, before tax</div></div>
     </div>
     <section class="inv-group">
       <div class="tier-header">
         <h2 class="tier-title">Clubs</h2>
-        <div class="tier-count">11 items · $1,845.19</div>
+        <div class="tier-count">12 items · $1,876.36</div>
       </div>
       <div class="inv-grid">
         <article class="inv-card">
-          <div class="inv-img"><img src="images/callaway-paradym-x-hybrid-3h-lh.webp" alt="Callaway Paradym X Hybrid" loading="lazy" width="600" height="600"></div>
+          <div class="inv-img"><img src="images/callaway-rogue-driver-105-lh.webp" alt="Callaway Rogue Driver" loading="lazy" width="600" height="600"></div>
           <div class="inv-body">
-            <div class="inv-name">Callaway Paradym X Hybrid</div>
-            <div class="inv-detail">3 Hybrid, Left Hand, Regular flex</div>
-            <div class="inv-meta">DICK&#x27;S Sporting Goods · Nov 28, 2025</div>
-            <div class="inv-price">$139.99</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/callaway-jaws-full-toe-wedge-54-chrome-lh.webp" alt="Callaway JAWS Full Toe Wedge" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">Callaway JAWS Full Toe Wedge</div>
-            <div class="inv-detail">54 deg / 12 deg bounce, Left handed, Regular flex, Steel · Chrome</div>
-            <div class="inv-meta">Curated · Feb 14, 2025</div>
-            <div class="inv-price">$76.76</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/taylormade-stealth-irons-lh-5-pw-aw.webp" alt="TaylorMade Stealth Irons" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">TaylorMade Stealth Irons</div>
-            <div class="inv-detail">5-PW, AW (7 irons), Left handed, Regular flex</div>
-            <div class="inv-meta">Curated · Feb 14, 2025</div>
-            <div class="inv-price">$539.97</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/callaway-paradym-ai-smoke-max-fairway-7w-lh.webp" alt="Callaway Paradym Ai Smoke Max Fairway Wood" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">Callaway Paradym Ai Smoke Max Fairway Wood</div>
-            <div class="inv-detail">7 Wood, Left Hand, Regular flex</div>
-            <div class="inv-meta">DICK&#x27;S Sporting Goods · Dec 6, 2024</div>
-            <div class="inv-price">$299.99</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/ping-g-le3-fetch-putter-lh.webp" alt="Ping G Le3 Fetch Putter" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">Ping G Le3 Fetch Putter</div>
-            <div class="inv-detail">33 in, Left Hand · Slate</div>
-            <div class="inv-meta">PGA Tour Superstore, East Palo Alto · Aug 24, 2024</div>
-            <div class="inv-price">$229.99</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/taylormade-sim2-max-5-wood-lh.webp" alt="TaylorMade SIM 2 MAX Fairway Wood" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">TaylorMade SIM 2 MAX Fairway Wood</div>
-            <div class="inv-detail">5 Wood 18 deg, Left Hand, Regular flex</div>
-            <div class="inv-meta">eBay (seller: globalgolf) · Dec 29, 2023</div>
-            <div class="inv-price">$59.99</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/callaway-big-bertha-4-hybrid-2019-lh.webp" alt="Callaway Big Bertha 4 Hybrid" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">Callaway Big Bertha 4 Hybrid</div>
-            <div class="inv-detail">4 Hybrid (2019), Graphite Regular, Left Hand</div>
-            <div class="inv-meta">eBay (seller: callawaygolfpreowned) · Oct 26, 2023</div>
-            <div class="inv-price">$72.89</div>
-          </div>
-        </article>
-        <article class="inv-card">
-          <div class="inv-img"><img src="images/taylormade-milled-grind-2-wedge-60-chrome-lh.webp" alt="TaylorMade Milled Grind 2 Wedge" loading="lazy" width="600" height="600"></div>
-          <div class="inv-body">
-            <div class="inv-name">TaylorMade Milled Grind 2 Wedge</div>
-            <div class="inv-detail">60 deg / 10 bounce, Dynamic Gold, Left Hand · Chrome</div>
-            <div class="inv-meta">eBay (seller: mikesgolfoutlet) · Aug 30, 2023</div>
-            <div class="inv-price">$64.99</div>
+            <div class="inv-name">Callaway Rogue Driver</div>
+            <div class="inv-detail">10.5 deg, Regular graphite, Left Hand</div>
+            <div class="inv-meta">eBay (seller: globalgolf) · Jan 7, 2023</div>
+            <div class="inv-price">$129.99<span class="inv-status on">Active</span></div>
           </div>
         </article>
         <article class="inv-card">
@@ -1613,25 +1554,97 @@
             <div class="inv-name">TaylorMade SIM MAX D 3 Wood</div>
             <div class="inv-detail">3 Wood 16 deg, Regular UST Mamiya Helium 5, Left Hand</div>
             <div class="inv-meta">eBay (seller: globalgolf) · Mar 20, 2023</div>
-            <div class="inv-price">$62.99</div>
+            <div class="inv-price">$62.99<span class="inv-status on">Active</span></div>
           </div>
         </article>
         <article class="inv-card">
-          <div class="inv-img"><img src="images/callaway-rogue-driver-105-lh.webp" alt="Callaway Rogue Driver" loading="lazy" width="600" height="600"></div>
+          <div class="inv-img"><img src="images/callaway-paradym-ai-smoke-max-fairway-7w-lh.webp" alt="Callaway Paradym Ai Smoke Max Fairway Wood" loading="lazy" width="600" height="600"></div>
           <div class="inv-body">
-            <div class="inv-name">Callaway Rogue Driver</div>
-            <div class="inv-detail">10.5 deg, Regular graphite, Left Hand</div>
-            <div class="inv-meta">eBay (seller: globalgolf) · Jan 7, 2023</div>
-            <div class="inv-price">$129.99</div>
+            <div class="inv-name">Callaway Paradym Ai Smoke Max Fairway Wood</div>
+            <div class="inv-detail">7 Wood, Left Hand, Regular flex</div>
+            <div class="inv-meta">DICK&#x27;S Sporting Goods · Dec 6, 2024</div>
+            <div class="inv-price">$299.99<span class="inv-status on">Active</span></div>
           </div>
         </article>
         <article class="inv-card">
+          <div class="inv-img"><img src="images/callaway-paradym-x-hybrid-3h-lh.webp" alt="Callaway Paradym X Hybrid" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway Paradym X Hybrid</div>
+            <div class="inv-detail">3 Hybrid, Left Hand, Regular flex</div>
+            <div class="inv-meta">DICK&#x27;S Sporting Goods · Nov 28, 2025</div>
+            <div class="inv-price">$139.99<span class="inv-status on">Active</span></div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/taylormade-stealth-irons-lh-5-pw-aw.webp" alt="TaylorMade Stealth Irons" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade Stealth Irons</div>
+            <div class="inv-detail">5-PW, AW (7 irons), Left handed, Regular flex</div>
+            <div class="inv-meta">Curated · Feb 14, 2025</div>
+            <div class="inv-price">$539.97<span class="inv-status on">Active</span></div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/callaway-jaws-full-toe-wedge-54-chrome-lh.webp" alt="Callaway JAWS Full Toe Wedge" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway JAWS Full Toe Wedge</div>
+            <div class="inv-detail">54 deg / 12 deg bounce, Left handed, Regular flex, Steel · Chrome</div>
+            <div class="inv-meta">Curated · Feb 14, 2025</div>
+            <div class="inv-price">$76.76<span class="inv-status on">Active</span></div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/taylormade-milled-grind-2-wedge-60-chrome-lh.webp" alt="TaylorMade Milled Grind 2 Wedge" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade Milled Grind 2 Wedge</div>
+            <div class="inv-detail">60 deg / 10 bounce, Dynamic Gold, Left Hand · Chrome</div>
+            <div class="inv-meta">eBay (seller: mikesgolfoutlet) · Aug 30, 2023</div>
+            <div class="inv-price">$64.99<span class="inv-status on">Active</span></div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/ping-g-le3-fetch-putter-lh.webp" alt="Ping G Le3 Fetch Putter" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Ping G Le3 Fetch Putter</div>
+            <div class="inv-detail">33 in, Left Hand · Slate</div>
+            <div class="inv-meta">PGA Tour Superstore, East Palo Alto · Aug 24, 2024</div>
+            <div class="inv-price">$229.99<span class="inv-status on">Active</span></div>
+          </div>
+        </article>
+        <article class="inv-card inv-inactive">
+          <div class="inv-img"><img src="images/taylormade-sim2-max-5-wood-lh.webp" alt="TaylorMade SIM 2 MAX Fairway Wood" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade SIM 2 MAX Fairway Wood</div>
+            <div class="inv-detail">5 Wood 18 deg, Left Hand, Regular flex</div>
+            <div class="inv-meta">eBay (seller: globalgolf) · Dec 29, 2023</div>
+            <div class="inv-price">$59.99<span class="inv-status off">Inactive</span></div>
+          </div>
+        </article>
+        <article class="inv-card inv-inactive">
+          <div class="inv-img"><img src="images/callaway-big-bertha-4-hybrid-2019-lh.webp" alt="Callaway Big Bertha 4 Hybrid" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway Big Bertha 4 Hybrid</div>
+            <div class="inv-detail">4 Hybrid (2019), Graphite Regular, Left Hand</div>
+            <div class="inv-meta">eBay (seller: callawaygolfpreowned) · Oct 26, 2023</div>
+            <div class="inv-price">$72.89<span class="inv-status off">Inactive</span></div>
+          </div>
+        </article>
+        <article class="inv-card inv-inactive">
           <div class="inv-img"><img src="images/callaway-big-bertha-irons-2008-4-pw-lh.webp" alt="Callaway Big Bertha Irons" loading="lazy" width="600" height="600"></div>
           <div class="inv-body">
             <div class="inv-name">Callaway Big Bertha Irons</div>
             <div class="inv-detail">4-PW (2008), Regular flex, Left Hand</div>
             <div class="inv-meta">eBay (seller: equinox-lootz) · Jan 4, 2023</div>
-            <div class="inv-price">$167.64</div>
+            <div class="inv-price">$167.64<span class="inv-status off">Inactive</span></div>
+          </div>
+        </article>
+        <article class="inv-card inv-inactive">
+          <div class="inv-img"><img src="images/pinemeadow-black-zinc-putter-lh.webp" alt="Pinemeadow Black Zinc Putter" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Pinemeadow Black Zinc Putter</div>
+            <div class="inv-detail">34 in, Left Hand · Black</div>
+            <div class="inv-meta">Amazon · Jan 4, 2023</div>
+            <div class="inv-price">$31.17<span class="inv-status off">Inactive</span></div>
           </div>
         </article>
       </div>
