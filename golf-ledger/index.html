@@ -676,6 +676,26 @@
     font-weight: 400;
   }
 
+
+  /* ===== INVENTORY ===== */
+  .inv-group { margin-bottom: 56px; }
+  .inv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+  .inv-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; box-shadow: 0 1px 0 var(--shadow); display: flex; flex-direction: column; }
+  .inv-img { aspect-ratio: 1 / 1; background: #fff; border-bottom: 1px solid var(--rule); display: flex; align-items: center; justify-content: center; }
+  .inv-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .inv-noimg { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: var(--ink-faint); background: var(--cream); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+  .inv-body { padding: 14px 16px 16px; font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+  .inv-name { font-size: 1rem; font-weight: 600; color: var(--forest-deep); line-height: 1.3; margin-bottom: 4px; }
+  .inv-detail { font-size: 13px; color: var(--ink-soft); line-height: 1.4; margin-bottom: 6px; }
+  .inv-meta { font-size: 12.5px; color: var(--ink-faint); line-height: 1.4; }
+  .inv-price { font-size: 14px; font-weight: 600; color: var(--forest); margin-top: 8px; }
+  @media (max-width: 720px) {
+    .inv-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .inv-body { padding: 10px 12px 12px; }
+    .view-tabs-inner { flex-wrap: wrap; justify-content: center; border-radius: 22px; }
+    .view-tab { padding: 8px 14px; font-size: 14px; min-height: 40px; }
+  }
+
   /* ===== RESPONSIVE ===== */
   @media (max-width: 720px) {
     .container { padding: 30px 20px 60px; }
@@ -713,7 +733,7 @@
   <!-- MASTHEAD -->
   <header class="masthead">
     <h1>Dan's Golf <em>Ledger</em></h1>
-    <p class="tagline" id="tagline" data-played="" data-wishlist="Courses still to play. Added as they catch the eye; moved to the ledger once the round is in the books." data-lessons="From the rounds. Newest first."></p>
+    <p class="tagline" id="tagline" data-played="" data-wishlist="Courses still to play. Added as they catch the eye; moved to the ledger once the round is in the books." data-lessons="From the rounds. Newest first." data-inventory="Golf gear from order emails. Returns left out."></p>
   </header>
 
   <!-- VIEW TABS -->
@@ -722,6 +742,7 @@
       <button class="view-tab" role="tab" id="tab-played" aria-controls="panel-played" aria-selected="true" data-view="played">Played<span class="view-count">66</span></button>
       <button class="view-tab" role="tab" id="tab-wishlist" aria-controls="panel-wishlist" aria-selected="false" tabindex="-1" data-view="wishlist">Wish List<span class="view-count" id="wish-count">2</span></button>
       <button class="view-tab" role="tab" id="tab-lessons" aria-controls="panel-lessons" aria-selected="false" tabindex="-1" data-view="lessons">Golf Lessons<span class="view-count" id="lesson-tab-count">2</span></button>
+      <button class="view-tab" role="tab" id="tab-inventory" aria-controls="panel-inventory" aria-selected="false" tabindex="-1" data-view="inventory">Inventory<span class="view-count" id="inv-tab-count">20</span></button>
     </div>
   </div>
 
@@ -1502,11 +1523,239 @@
   </div>
   <!-- /PANEL: LESSONS -->
 
+  <!-- ===== PANEL: INVENTORY ===== -->
+  <div class="view-panel" id="panel-inventory" role="tabpanel" aria-labelledby="tab-inventory" hidden>
+    <div class="stats stats-2">
+      <div class="stat"><div class="stat-number" id="inv-stat-units">20</div><div class="stat-label">Items</div></div>
+      <div class="stat"><div class="stat-number">$2,372.46</div><div class="stat-label">Spent, before tax</div></div>
+    </div>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Clubs</h2>
+        <div class="tier-count">5 items · $1,116.70</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/callaway-paradym-x-hybrid-3h-lh.webp" alt="Callaway Paradym X Hybrid" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway Paradym X Hybrid</div>
+            <div class="inv-detail">3 Hybrid, Left Hand, Regular flex</div>
+            <div class="inv-meta">DICK&#x27;S Sporting Goods · Nov 28, 2025</div>
+            <div class="inv-price">$139.99</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/callaway-jaws-full-toe-wedge-54-chrome-lh.webp" alt="Callaway JAWS Full Toe Wedge" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway JAWS Full Toe Wedge</div>
+            <div class="inv-detail">54 deg / 12 deg bounce, Left handed, Regular flex, Steel · Chrome</div>
+            <div class="inv-meta">Curated · Feb 14, 2025</div>
+            <div class="inv-price">$76.76</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/taylormade-stealth-irons-lh-5-pw-aw.webp" alt="TaylorMade Stealth Irons" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade Stealth Irons</div>
+            <div class="inv-detail">5-PW, AW (7 irons), Left handed, Regular flex</div>
+            <div class="inv-meta">Curated · Feb 14, 2025</div>
+            <div class="inv-price">$539.97</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/callaway-paradym-ai-smoke-max-fairway-7w-lh.webp" alt="Callaway Paradym Ai Smoke Max Fairway Wood" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Callaway Paradym Ai Smoke Max Fairway Wood</div>
+            <div class="inv-detail">7 Wood, Left Hand, Regular flex</div>
+            <div class="inv-meta">DICK&#x27;S Sporting Goods · Dec 6, 2024</div>
+            <div class="inv-price">$299.99</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/taylormade-sim2-max-5-wood-lh.webp" alt="TaylorMade SIM 2 MAX Fairway Wood" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade SIM 2 MAX Fairway Wood</div>
+            <div class="inv-detail">5 Wood 18 deg, Left Hand, Regular flex</div>
+            <div class="inv-meta">eBay (seller: globalgolf) · Dec 29, 2023</div>
+            <div class="inv-price">$59.99</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Apparel</h2>
+        <div class="tier-count">5 items · $567.00</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/malbon-adidas-go-to-utility-jacket-black.webp" alt="Malbon x adidas Go-To Utility DWR Full Zip Jacket" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Malbon x adidas Go-To Utility DWR Full Zip Jacket</div>
+            <div class="inv-detail">L · Black</div>
+            <div class="inv-meta">Malbon Golf · Nov 24, 2025</div>
+            <div class="inv-price">$94.00</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/malbon-jovis-solid-polo-kelly-green.webp" alt="Malbon Jovis Solid Polo" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Malbon Jovis Solid Polo</div>
+            <div class="inv-detail">L · Kelly Green</div>
+            <div class="inv-meta">Malbon Golf · Nov 24, 2025</div>
+            <div class="inv-price">$76.00</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/malbon-adidas-go-to-utility-jacket-navy.webp" alt="Malbon x adidas Go-To Utility DWR Full Zip Jacket" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Malbon x adidas Go-To Utility DWR Full Zip Jacket</div>
+            <div class="inv-detail">L · Collegiate Navy</div>
+            <div class="inv-meta">Malbon Golf · Dec 2, 2024</div>
+            <div class="inv-price">$109.00</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/malbon-aspen-jacket-forest-ivory.webp" alt="Malbon Aspen Jacket" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Malbon Aspen Jacket</div>
+            <div class="inv-detail">XL · Forest/Ivory</div>
+            <div class="inv-meta">Malbon Golf · Jul 26, 2024</div>
+            <div class="inv-price">$158.00</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/malbon-nylon-popover-jacket-dark-green.webp" alt="Malbon x Waste Management Nylon Popover Jacket" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Malbon x Waste Management Nylon Popover Jacket</div>
+            <div class="inv-detail">L · Dark Green</div>
+            <div class="inv-meta">Malbon Golf · Jul 26, 2024</div>
+            <div class="inv-price">$130.00</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Shoes</h2>
+        <div class="tier-count">2 items · $259.99</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/footjoy-traditions-saddle-white-11-wide.webp" alt="FootJoy Men&#x27;s Traditions Saddle Golf Shoes (Previous Season)" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">FootJoy Men&#x27;s Traditions Saddle Golf Shoes (Previous Season)</div>
+            <div class="inv-detail">11 Wide (2E) · White</div>
+            <div class="inv-meta">DICK&#x27;S Sporting Goods · Sep 17, 2026</div>
+            <div class="inv-price">$119.99</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/new-balance-550-golf-white-green.webp" alt="New Balance 550 Golf" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">New Balance 550 Golf</div>
+            <div class="inv-detail">12 · White/Green</div>
+            <div class="inv-meta">Malbon Golf · Jan 12, 2025</div>
+            <div class="inv-price">$140.00</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Balls</h2>
+        <div class="tier-count">4 items · $341.81</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/lostgolfballs-titleist-pro-v1-2021-96-bag.webp" alt="Titleist Pro V1 2021, 96-ball Bag, Near Mint (4A)" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Titleist Pro V1 2021, 96-ball Bag, Near Mint (4A)</div>
+            <div class="inv-detail">96 balls · White</div>
+            <div class="inv-meta">LostGolfBalls.com · Sep 1, 2026</div>
+            <div class="inv-price">$119.94</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/lostgolfballs-taylormade-tp5x-96-bucket.webp" alt="TaylorMade TP5x (2023 &amp; Prior), 96-ball Bucket, Near Mint (4A)" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">TaylorMade TP5x (2023 &amp; Prior), 96-ball Bucket, Near Mint (4A)</div>
+            <div class="inv-detail">96 balls · White</div>
+            <div class="inv-meta">LostGolfBalls.com · Nov 22, 2025</div>
+            <div class="inv-price">$107.93</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/lostgolfballs-titleist-pro-v1-2018-48-bucket-x2.webp" alt="Titleist Pro V1 2018, 48-ball Bucket, Near Mint (4A)" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Titleist Pro V1 2018, 48-ball Bucket, Near Mint (4A)</div>
+            <div class="inv-detail">48 balls per bucket (96 total) · White</div>
+            <div class="inv-meta">LostGolfBalls.com · Nov 29, 2024</div>
+            <div class="inv-price">$56.97 × 2</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Gloves</h2>
+        <div class="tier-count">3 items · $67.97</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><img src="images/vice-pure-cadet-glove-white.webp" alt="Vice Golf Pure Cadet Golf Glove" loading="lazy" width="600" height="600"></div>
+          <div class="inv-body">
+            <div class="inv-name">Vice Golf Pure Cadet Golf Glove</div>
+            <div class="inv-detail">ML, RH (as listed in the email) · White</div>
+            <div class="inv-meta">TikTok Shop (seller: Vice Golf) · Nov 22, 2025</div>
+            <div class="inv-price">$19.99</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><div class="inv-noimg">No photo</div></div>
+          <div class="inv-body">
+            <div class="inv-name">Vice Golf Pure Eden Green 2025 Glove</div>
+            <div class="inv-detail">ML, RH (as listed in the email) · Eden Green</div>
+            <div class="inv-meta">TikTok Shop (seller: Vice Golf) · Nov 22, 2025</div>
+            <div class="inv-price">$23.99</div>
+          </div>
+        </article>
+        <article class="inv-card">
+          <div class="inv-img"><div class="inv-noimg">No photo</div></div>
+          <div class="inv-body">
+            <div class="inv-name">Vice Golf Pure Magnet Golf Glove</div>
+            <div class="inv-detail">ML, RH (as listed in the email) · Magnet</div>
+            <div class="inv-meta">TikTok Shop (seller: Vice Golf) · Nov 22, 2025</div>
+            <div class="inv-price">$23.99</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="inv-group">
+      <div class="tier-header">
+        <h2 class="tier-title">Accessories</h2>
+        <div class="tier-count">1 item · $18.99</div>
+      </div>
+      <div class="inv-grid">
+        <article class="inv-card">
+          <div class="inv-img"><div class="inv-noimg">No photo</div></div>
+          <div class="inv-body">
+            <div class="inv-name">Golf Tees - Durable, USGA approved (Pack of 10, 120 pcs)</div>
+            <div class="inv-detail">Pack of 10 (120 pcs)</div>
+            <div class="inv-meta">TikTok Shop (seller: VAGUYGY SHOP) · Oct 27, 2025</div>
+            <div class="inv-price">$18.99</div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+  <!-- /PANEL: INVENTORY -->
+
   <!-- COLOPHON -->
   <div class="colophon">
     Compiled from Golfshot scorecards, Golf Digest 2025–26 rankings, and Golfweek's Best lists ·
     Set in Inter and Lora ·
-    Last revised November 29, 2026
+    Last revised December 1, 2026
   </div>
 
 </div>
@@ -1551,10 +1800,10 @@
   });
   function fromHash() {
     var h = location.hash;
-    show(h === '#wishlist' ? 'wishlist' : h === '#lessons' ? 'lessons' : 'played', false);
+    show(h === '#wishlist' ? 'wishlist' : h === '#lessons' ? 'lessons' : h === '#inventory' ? 'inventory' : 'played', false);
   }
   window.addEventListener('hashchange', fromHash);
-  if (location.hash === '#wishlist' || location.hash === '#lessons') fromHash();
+  if (location.hash === '#wishlist' || location.hash === '#lessons' || location.hash === '#inventory') fromHash();
 })();
 </script>
 </body>
