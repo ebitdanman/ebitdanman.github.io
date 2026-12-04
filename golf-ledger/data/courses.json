@@ -1,0 +1,1467 @@
+{
+  "tiers": [
+    {
+      "id": "special",
+      "title": "Special",
+      "description": "Trophy courses. Top 100 ranks, ultra-private clubs, and destination golf."
+    },
+    {
+      "id": "quality",
+      "title": "Quality",
+      "description": "Very good courses worth a drive. Solid daily-fees, member tracks, and resort layouts that hold up architecturally."
+    },
+    {
+      "id": "runofmill",
+      "title": "Run of the Mill",
+      "description": "Decent courses, fine for a casual round. Local daily-fees, mid-tier resort tracks, and second-string options."
+    },
+    {
+      "id": "munis",
+      "title": "Cheap Munis",
+      "description": "Short courses, par-3s, and 9-holers where prestige isn't really the point. Practice grounds, family rounds, casual play."
+    }
+  ],
+  "courses": [
+    {
+      "id": "cypress-point-club",
+      "name": "Cypress Point Club",
+      "short_name": "Cypress Point",
+      "tier": "special",
+      "location": "Pebble Beach, CA",
+      "country": "United States",
+      "details": "Alister MacKenzie & Robert Hunter 1928",
+      "architects": [
+        "Alister MacKenzie"
+      ],
+      "current_top100": true,
+      "price": null,
+      "note": "#3 in America on Golf Digest's 100 Greatest. MacKenzie's finest work alongside Augusta National. ~250 members, invite-only, no commercial tournaments since 1990. Played June 11 — the 16th is the most iconic golf hole on Earth. Bogey on #16 and birdie on #8.",
+      "tags": [
+        {
+          "kind": "top100",
+          "label": "Top 3 America"
+        },
+        {
+          "kind": "private",
+          "label": "Ultra-Private"
+        }
+      ],
+      "ghin_course_names": [
+        "Cypress Point Club"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-institute",
+      "name": "The Institute",
+      "tier": "special",
+      "location": "Morgan Hill, CA",
+      "country": "United States",
+      "details": "Bob Baldock / Fry family 2001",
+      "architects": [
+        "Bob Baldock"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Arguably the most exclusive golf club in America — fewer than 50 members total, built by the Fry family on 1,500 acres in the Morgan Hill hills. Augusta-inspired holes, mandatory caddies, no Golf Digest ranking because panelists can't get on to score it. Played October 29.",
+      "tags": [
+        {
+          "kind": "private",
+          "label": "<50 Members"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "kapalua-plantation",
+      "name": "Kapalua Plantation",
+      "tier": "special",
+      "location": "Maui, Hawaii",
+      "country": "United States",
+      "details": "Coore-Crenshaw 1991",
+      "architects": [
+        "Coore-Crenshaw"
+      ],
+      "current_top100": true,
+      "price": {
+        "amount": "$529",
+        "note": null
+      },
+      "note": "#23 on Golf Digest's America's 100 Greatest Public (2025–26). Hosts the PGA Tour's Sentry Tournament of Champions every January.",
+      "tags": [
+        {
+          "kind": "top100",
+          "label": "Top 100 Public #23"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "california-golf-club",
+      "name": "California Golf Club",
+      "short_name": "Cal Club",
+      "tier": "special",
+      "location": "South San Francisco, CA",
+      "country": "United States",
+      "details": "MacKenzie · Phillips restoration",
+      "architects": [
+        "Alister MacKenzie"
+      ],
+      "current_top100": true,
+      "price": {
+        "amount": "$150",
+        "note": "guest fee"
+      },
+      "note": "#57 on Golf Digest's America's 100 Greatest (2025–26) — the elite combined list. #29 on Golfweek's Top 200 Classic. Played April 2026.",
+      "tags": [
+        {
+          "kind": "top100",
+          "label": "Top 100 Combined #57"
+        },
+        {
+          "kind": "private",
+          "label": "Private"
+        }
+      ],
+      "ghin_course_names": [
+        "California GC of SF"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-preserve",
+      "name": "The Preserve",
+      "tier": "special",
+      "location": "Carmel, CA",
+      "country": "United States",
+      "details": "Tom Fazio 2000",
+      "architects": [
+        "Tom Fazio"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Ultra-private with ~300 members and no resort access — more exclusive than most ranked courses. Currently #115 Second 100 Greatest. You ranked it above Harding personally.",
+      "tags": [
+        {
+          "kind": "private",
+          "label": "Restricted"
+        },
+        {
+          "kind": "formerly",
+          "label": "Formerly Top 100"
+        }
+      ],
+      "ghin_course_names": [
+        "Preserve Golf Club (The)"
+      ],
+      "images": []
+    },
+    {
+      "id": "stanford-golf-course",
+      "name": "Stanford Golf Course",
+      "short_name": "Stanford",
+      "tier": "special",
+      "location": "Stanford, CA",
+      "country": "United States",
+      "details": "George C. Thomas Jr. & William P. Bell 1930",
+      "architects": [
+        "George C. Thomas Jr.",
+        "William P. Bell"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$125",
+        "note": "guest fee"
+      },
+      "note": "#57 on Golf Digest's Best in California (2025-26). Was on America's 100 Greatest 1969-1976. Golden Age design by the same Thomas/Bell team behind Riviera and Bel-Air. Tom Watson, Tiger Woods, and Mickey Wright honed their games here. Restricted to Stanford affiliates and their guests.",
+      "tags": [
+        {
+          "kind": "private",
+          "label": "Ultra-Private"
+        },
+        {
+          "kind": "formerly",
+          "label": "Formerly Top 100"
+        }
+      ],
+      "ghin_course_names": [
+        "Stanford University GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "tpc-harding-park",
+      "name": "TPC Harding Park",
+      "tier": "special",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": "Willie Watson 1925",
+      "architects": [
+        "Willie Watson"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$150",
+        "note": null
+      },
+      "note": "Hosted the 2020 PGA Championship (Collin Morikawa). Generally regarded as the best municipal course in America. Tournament-tough, panelist-respected.",
+      "tags": [
+        {
+          "kind": "major",
+          "label": "PGA Championship Host"
+        }
+      ],
+      "ghin_course_names": [
+        "Harding Park (TPC) GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "black-mesa",
+      "name": "Black Mesa",
+      "tier": "special",
+      "location": "La Mesilla, NM",
+      "country": "United States",
+      "details": "Baxter Spann 2003",
+      "architects": [
+        "Baxter Spann"
+      ],
+      "current_top100": true,
+      "price": null,
+      "note": "#85 on America's 100 Greatest Public (2025–26). High-desert routing through arroyos and piñon — one of the best public courses in the Southwest.",
+      "tags": [
+        {
+          "kind": "top100",
+          "label": "Top 100 Public #85"
+        }
+      ],
+      "ghin_course_names": [
+        "BLACK MESA GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "jacks-point",
+      "name": "Jack's Point",
+      "tier": "special",
+      "location": "Queenstown, New Zealand",
+      "country": "New Zealand",
+      "details": "John Darby 2008",
+      "architects": [
+        "John Darby"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$273",
+        "note": null
+      },
+      "note": "On various world top-100 lists (top100golfcourses.com), though not Golf Digest's US-only rankings. Iconic Lake Wakatipu setting with The Remarkables backdrop.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "World Top 100"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "half-moon-bay-ocean",
+      "name": "Half Moon Bay (Ocean)",
+      "tier": "special",
+      "location": "Half Moon Bay, CA",
+      "country": "United States",
+      "details": "Arthur Hills 1997",
+      "architects": [
+        "Arthur Hills"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$187",
+        "note": null
+      },
+      "note": "Was on Golf Digest's Top 100 Public list in past cycles. The dramatic coastal routing — bluff-top closing holes overlooking the Pacific make it one of the most photogenic public courses in California.",
+      "tags": [
+        {
+          "kind": "formerly",
+          "label": "Formerly Top 100"
+        }
+      ],
+      "ghin_course_names": [
+        "Half Moon Bay GL - Ocean"
+      ],
+      "images": []
+    },
+    {
+      "id": "maderas",
+      "name": "Maderas",
+      "tier": "special",
+      "location": "Poway, CA",
+      "country": "United States",
+      "details": "Johnny Miller / Robert Muir Graves 1999",
+      "architects": [
+        "Johnny Miller"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Was on Top 100 Public 2013–2016, peaked at #89. Currently #20 California public list. Dramatic canyon routing.",
+      "tags": [
+        {
+          "kind": "formerly",
+          "label": "Formerly Top 100"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "old-greenwood",
+      "name": "Old Greenwood",
+      "tier": "special",
+      "location": "Truckee, CA",
+      "country": "United States",
+      "details": "Jack Nicklaus 2004",
+      "architects": [
+        "Jack Nicklaus"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Premier Tahoe-area golf, part of the Tahoe Mountain Club private resort. Major tournament prep venue.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "la-vie-est-belle-old",
+      "name": "La Vie est Belle (Old)",
+      "tier": "quality",
+      "location": "Chuncheon, South Korea",
+      "country": "South Korea",
+      "details": "Ahn Moon-hwan 2015",
+      "architects": [
+        "Ahn Moon-hwan"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Kolon Group's public course in the Gangwon hills, an hour from Seoul — hanok clubhouse, 126 bunkers, terraced rice paddies along the par-5 15th. #27 on Golf Digest Korea's Best 50 (2025–26); #7 on Golf Magazine Korea's Top 10 Public (2022–23). Where it started: your first full 18, played November 5, 2022.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "South Korea"
+        },
+        {
+          "kind": "top100",
+          "label": "Korea Top 30"
+        },
+        {
+          "kind": "formerly",
+          "label": "First 18"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "yocha-dehe",
+      "name": "Yocha Dehe",
+      "tier": "quality",
+      "location": "Brooks, CA",
+      "country": "United States",
+      "details": "Brad Bell 2008",
+      "architects": [
+        "Brad Bell"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$119",
+        "note": null
+      },
+      "note": "#6 on Golfweek's California Best You Can Play. Top-tier conditioning and a strong RTJ-style routing.",
+      "tags": [
+        {
+          "kind": "top100",
+          "label": "CA Top 10"
+        }
+      ],
+      "ghin_course_names": [
+        "Yocha Dehe GC at Cache Creek"
+      ],
+      "images": []
+    },
+    {
+      "id": "fairmont-chateau-whistler",
+      "name": "Fairmont Chateau Whistler",
+      "short_name": "Chateau Whistler",
+      "tier": "quality",
+      "location": "Whistler, BC",
+      "country": "Canada",
+      "details": "RTJ Jr. 1993",
+      "architects": [
+        "Robert Trent Jones Jr."
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "C$300",
+        "note": "summer, cart incl. · ≈ US$209"
+      },
+      "note": "RTJ Jr. carved it into the flank of Blackcomb — 400+ feet of elevation change, creeks, granite, old Douglas firs. Golf Digest's Best New Resort Course in Canada when it opened. #47 on SCOREGolf's Top 59 Public in Canada (2025).",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "Canada"
+        },
+        {
+          "kind": "top100",
+          "label": "Canada Public #47"
+        }
+      ],
+      "ghin_course_names": [
+        "CHATEAU WHISTLER GOLF CLUB"
+      ],
+      "images": []
+    },
+    {
+      "id": "the-course-at-wente-vineyards",
+      "name": "The Course at Wente Vineyards",
+      "tier": "quality",
+      "location": "Livermore, CA",
+      "country": "United States",
+      "details": "Greg Norman 1998",
+      "architects": [
+        "Greg Norman"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$172",
+        "note": null
+      },
+      "note": "Norman's upscale Livermore Valley daily-fee through vineyards, oak woodland, and grassland hills — slope 143 from the tips. Hosted the Nationwide Tour's Livermore Valley Wine Country Championship 2006–08. Listed in Golf Digest's Best Courses You Can Play in California.",
+      "tags": [],
+      "ghin_course_names": [
+        "Wente Vineyards (Course at)"
+      ],
+      "images": []
+    },
+    {
+      "id": "half-moon-bay-old",
+      "name": "Half Moon Bay (Old)",
+      "short_name": "HMB Old",
+      "tier": "quality",
+      "location": "Half Moon Bay, CA",
+      "country": "United States",
+      "details": "Francis Duane / Arnold Palmer 1973",
+      "architects": [
+        "Arnold Palmer"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "The inland sister course to Ocean. Solid Bay Area public — wide fairways, parkland routing, less dramatic than Ocean but still a strong round.",
+      "tags": [],
+      "ghin_course_names": [
+        "Half Moon Bay GL - Old"
+      ],
+      "images": []
+    },
+    {
+      "id": "silver-creek-valley-cc",
+      "name": "Silver Creek Valley CC",
+      "tier": "quality",
+      "location": "San Jose, CA",
+      "country": "United States",
+      "details": "Mike Strantz 1991",
+      "architects": [
+        "Mike Strantz"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$150",
+        "note": "guest fee"
+      },
+      "note": "Strantz's Bay Area private — visually dramatic, big elevation changes, elite club.",
+      "tags": [
+        {
+          "kind": "private",
+          "label": "Private"
+        }
+      ],
+      "ghin_course_names": [
+        "Silver Creek Valley CC"
+      ],
+      "images": []
+    },
+    {
+      "id": "kelly-plantation",
+      "name": "Kelly Plantation",
+      "tier": "quality",
+      "location": "Destin, FL",
+      "country": "United States",
+      "details": "Fred Couples / Gene Bates 2000",
+      "architects": [
+        "Fred Couples"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Top Destin daily-fee. Couples-designed, runs along Choctawhatchee Bay. Best of the Florida Panhandle group.",
+      "tags": [],
+      "ghin_course_names": [
+        "Kelly Plantation Golf Club"
+      ],
+      "images": []
+    },
+    {
+      "id": "royal-hawaiian",
+      "name": "Royal Hawaiian",
+      "tier": "quality",
+      "location": "Kailua, HI",
+      "country": "United States",
+      "details": "Pete and P.B. Dye 1995",
+      "architects": [
+        "Pete Dye"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "\"Jurassic Park\" reputation — set in a Ko'olau valley with Pete Dye fingerprints and dramatic visual punctuation.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "bodega-harbour",
+      "name": "Bodega Harbour",
+      "short_name": "Bodega",
+      "tier": "quality",
+      "location": "Bodega Bay, CA",
+      "country": "United States",
+      "details": "RTJ Jr. 1977",
+      "architects": [
+        "Robert Trent Jones Jr."
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "NorCal coastal links. The closing stretch by the ocean is the draw — wild, windy, scenic.",
+      "tags": [],
+      "ghin_course_names": [
+        "Bodega Harbour (Links at) - Links at Bodega Harbour"
+      ],
+      "images": []
+    },
+    {
+      "id": "turtle-bay-palmer",
+      "name": "Turtle Bay (Palmer)",
+      "short_name": "Turtle Bay",
+      "tier": "quality",
+      "location": "Kahuku, HI",
+      "country": "United States",
+      "details": "Arnold Palmer / Ed Seay 1992",
+      "architects": [
+        "Arnold Palmer"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Hosts the PGA Tour Champions' Mitsubishi Electric Championship. North Shore Oahu resort flagship.",
+      "tags": [],
+      "ghin_course_names": [
+        "Turtle Bay Golf - Arnold Palmer Course"
+      ],
+      "images": []
+    },
+    {
+      "id": "arrowhead",
+      "name": "Arrowhead",
+      "tier": "quality",
+      "location": "Littleton, CO",
+      "country": "United States",
+      "details": "RTJ Jr. 1973",
+      "architects": [
+        "Robert Trent Jones Jr."
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Iconic red rock formations frame the routing. Higher prestige and price than Front Range peers.",
+      "tags": [],
+      "ghin_course_names": [
+        "Arrowhead Golf Club"
+      ],
+      "images": []
+    },
+    {
+      "id": "cabo-del-sol-desert",
+      "name": "Cabo del Sol (Desert)",
+      "short_name": "Cabo del Sol",
+      "tier": "quality",
+      "location": "Los Cabos, Mexico",
+      "country": "Mexico",
+      "details": "Tom Weiskopf 2001",
+      "architects": [
+        "Tom Weiskopf"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "The inland sister to Cabo del Sol's famed Ocean Course. Now part of Cove Club, the Discovery Land Company private development. Solid Weiskopf routing through desert terrain.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "Mexico"
+        },
+        {
+          "kind": "private",
+          "label": "Cove Club"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "crystal-springs",
+      "name": "Crystal Springs",
+      "tier": "quality",
+      "location": "Burlingame, CA",
+      "country": "United States",
+      "details": "Herbert Fowler / RTJ Sr. 1924",
+      "architects": [
+        "Robert Trent Jones Sr."
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$115",
+        "note": null
+      },
+      "note": "Strong Bay Area public set in a watershed reserve. Solid panelist reputation.",
+      "tags": [],
+      "ghin_course_names": [
+        "Crystal Springs GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "encinitas-ranch",
+      "name": "Encinitas Ranch",
+      "tier": "quality",
+      "location": "Encinitas, CA",
+      "country": "United States",
+      "details": "Cary Bickler 1998",
+      "architects": [
+        "Cary Bickler"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Top SD daily-fee with ocean views from the back nine.",
+      "tags": [],
+      "ghin_course_names": [
+        "Encinitas Ranch Golf Course"
+      ],
+      "images": []
+    },
+    {
+      "id": "steele-canyon",
+      "name": "Steele Canyon",
+      "tier": "quality",
+      "location": "Jamul, CA",
+      "country": "United States",
+      "details": "Gary Player 1991",
+      "architects": [
+        "Gary Player"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "27-hole Player design in the East County hills. Top tier of San Diego daily-fees.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "sandia-resort",
+      "name": "Sandia Resort",
+      "tier": "quality",
+      "location": "Albuquerque, NM",
+      "country": "United States",
+      "details": "Scott Miller 2005",
+      "architects": [
+        "Scott Miller"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Premier Albuquerque resort course at the foot of the Sandia Mountains.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "presidio",
+      "name": "Presidio",
+      "tier": "quality",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": "Robert Johnstone 1895 (Robert Trent Jones Jr. 2002 redo)",
+      "architects": [
+        "Robert Trent Jones Jr."
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$124",
+        "note": null
+      },
+      "note": "Historic SF club — oldest west of the Mississippi. Tight, wooded routing through the national park.",
+      "tags": [],
+      "ghin_course_names": [
+        "Presidio GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "tilden-park",
+      "name": "Tilden Park",
+      "tier": "quality",
+      "location": "Berkeley, CA",
+      "country": "United States",
+      "details": "William Park Bell 1937",
+      "architects": [
+        "William P. Bell"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$101",
+        "note": null
+      },
+      "note": "Highly regarded East Bay muni. Hilly, hard, character-rich. Tillinghast-era pedigree.",
+      "tags": [],
+      "ghin_course_names": [
+        "Tilden Park GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "pacific-grove-links",
+      "name": "Pacific Grove Links",
+      "tier": "quality",
+      "location": "Pacific Grove, CA",
+      "country": "United States",
+      "details": "H. Chandler Egan 1932",
+      "architects": [
+        "H. Chandler Egan"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "\"Poor man's Pebble\" — front nine inland, back nine on the actual ocean cliffs. Genuine links character on the back.",
+      "tags": [],
+      "ghin_course_names": [
+        "Pacific Grove GL"
+      ],
+      "images": []
+    },
+    {
+      "id": "furry-creek",
+      "name": "Furry Creek",
+      "tier": "quality",
+      "location": "Furry Creek, BC",
+      "country": "Canada",
+      "details": "Robert Muir Graves 1993",
+      "architects": [
+        "Robert Muir Graves"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "C$72–145",
+        "note": "dynamic, cart incl. · ≈ US$50–101"
+      },
+      "note": "Billed as \"BC's most scenic golf course.\" Sea-to-Sky mountain track with blind shots and ravine carries, dropping to the 14th — a 211-yard par-3 on a rock peninsula in Howe Sound. Not on SCOREGolf's public list; the views carry it.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "Canada"
+        }
+      ],
+      "ghin_course_names": [
+        "FURRY CREEK GOLF CLUB"
+      ],
+      "images": []
+    },
+    {
+      "id": "northwood",
+      "name": "Northwood",
+      "tier": "quality",
+      "location": "Monte Rio, CA",
+      "country": "United States",
+      "details": "Alister MacKenzie 1928",
+      "architects": [
+        "Alister MacKenzie"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "MacKenzie 9-holer hidden in the redwoods. Architecturally significant beyond its size.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [
+        "Northwood GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "healdsburg-tayman-park",
+      "name": "Healdsburg / Tayman Park",
+      "short_name": "Healdsburg",
+      "tier": "quality",
+      "location": "Healdsburg, CA",
+      "country": "United States",
+      "details": "Alister MacKenzie 1922",
+      "architects": [
+        "Alister MacKenzie"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Another MacKenzie 9-holer in Sonoma. Historic, quirky, low-key.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "poppy-ridge",
+      "name": "Poppy Ridge",
+      "tier": "quality",
+      "location": "Livermore, CA",
+      "country": "United States",
+      "details": "Rees Jones / Jay Blasi 2024 redesign",
+      "architects": [
+        "Rees Jones"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$125",
+        "note": null
+      },
+      "note": "NCGA's home course. Recently redesigned by Jay Blasi — modernized, walkable, much improved over the original Rees Jones routing.",
+      "tags": [],
+      "ghin_course_names": [
+        "Poppy Ridge GC - Championship Course"
+      ],
+      "images": []
+    },
+    {
+      "id": "olympic-club-cliffs",
+      "name": "Olympic Club (Cliffs)",
+      "short_name": "Olympic Cliffs",
+      "tier": "quality",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": "Tom Weiskopf 2017",
+      "architects": [
+        "Tom Weiskopf"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "The par-3 short course at Olympic — not the Lake. Fun, walkable, but architecturally separate from the major-championship course.",
+      "tags": [
+        {
+          "kind": "private",
+          "label": "Private Club"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "indian-valley",
+      "name": "Indian Valley",
+      "tier": "quality",
+      "location": "Novato, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": {
+        "amount": "$119",
+        "note": null
+      },
+      "note": "Solid Marin track. Good rotation course for the North Bay set.",
+      "tags": [],
+      "ghin_course_names": [
+        "Indian Valley GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "corica-park-south",
+      "name": "Corica Park (South)",
+      "short_name": "Corica Park",
+      "tier": "quality",
+      "location": "Alameda, CA",
+      "country": "United States",
+      "details": "Rees Jones renovation 2018",
+      "architects": [
+        "Rees Jones"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$115",
+        "note": null
+      },
+      "note": "Best East Bay muni since the renovation. Wide fairways, big greens, well-conditioned.",
+      "tags": [],
+      "ghin_course_names": [
+        "Corica Park GC - South"
+      ],
+      "images": []
+    },
+    {
+      "id": "peacock-gap",
+      "name": "Peacock Gap",
+      "tier": "runofmill",
+      "location": "San Rafael, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": {
+        "amount": "$85",
+        "note": null
+      },
+      "note": "Solid NorCal club, your regular spot. Beats most of its peers on conditioning.",
+      "tags": [],
+      "ghin_course_names": [
+        "Peacock Gap GCC"
+      ],
+      "images": []
+    },
+    {
+      "id": "incline-village-championship",
+      "name": "Incline Village (Championship)",
+      "short_name": "Incline Village",
+      "tier": "runofmill",
+      "location": "Incline Village, NV",
+      "country": "United States",
+      "details": "RTJ Sr. 1964",
+      "architects": [
+        "Robert Trent Jones Sr."
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Tahoe RTJ Sr., scenic, but on the slow decline. Decent for a vacation round.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "coronado-muni",
+      "name": "Coronado Muni",
+      "tier": "runofmill",
+      "location": "Coronado, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Iconic SD muni — the hardest tee time in golf. Course itself is flat and unremarkable, but the location and history matter.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "mililani",
+      "name": "Mililani",
+      "tier": "runofmill",
+      "location": "Mililani, HI",
+      "country": "United States",
+      "details": "Bob Baldock 1966",
+      "architects": [
+        "Bob Baldock"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$160",
+        "note": "visitor rate"
+      },
+      "note": "Central Oahu plateau course between the Waianae and Ko'olau ranges. Flat, walkable, lined with Norfolk pines; the century-old Waiahole Ditch guards the par-5 7th. Pleasant, but no Turtle Bay.",
+      "tags": [],
+      "ghin_course_names": [
+        "Mililani Golf Club"
+      ],
+      "images": []
+    },
+    {
+      "id": "terrace-downs",
+      "name": "Terrace Downs",
+      "tier": "runofmill",
+      "location": "Canterbury, NZ",
+      "country": "New Zealand",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "NZ resort with mountain backdrop. Pleasant setting, average architecture.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "New Zealand"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "lincoln-park",
+      "name": "Lincoln Park",
+      "tier": "runofmill",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Cliffside SF muni with Golden Gate views. Course is short and quirky, but the views carry it.",
+      "tags": [],
+      "ghin_course_names": [
+        "Lincoln Park GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "regatta-bay",
+      "name": "Regatta Bay",
+      "tier": "runofmill",
+      "location": "Destin, FL",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Solid Destin daily-fee. Decent Florida resort track.",
+      "tags": [],
+      "ghin_course_names": [
+        "Regatta Bay Golf & Country Club"
+      ],
+      "images": []
+    },
+    {
+      "id": "raven-sandestin",
+      "name": "Raven (Sandestin)",
+      "tier": "runofmill",
+      "location": "Miramar Beach, FL",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Decent Sandestin resort track. The better of the two Sandestin courses you played.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "common-ground",
+      "name": "Common Ground",
+      "tier": "runofmill",
+      "location": "Aurora, CO",
+      "country": "United States",
+      "details": "Tom Doak 2009",
+      "architects": [
+        "Tom Doak"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": "Quality Denver muni — actually a Doak design, which most people don't realize. Punches above its price.",
+      "tags": [],
+      "ghin_course_names": [
+        "CommonGround Golf Course"
+      ],
+      "images": []
+    },
+    {
+      "id": "fox-hollow",
+      "name": "Fox Hollow",
+      "tier": "runofmill",
+      "location": "Lakewood, CO",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Solid Front Range muni. Multiple nines, good value.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "sunstone",
+      "name": "Sunstone",
+      "tier": "runofmill",
+      "location": "Pemberton, BC",
+      "country": "Canada",
+      "details": "Boyd Barr 1989",
+      "architects": [
+        "Boyd Barr"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "C$85–95",
+        "note": "summer · ≈ US$59–66"
+      },
+      "note": "The old Pemberton Valley course, renamed from the Meadows at Pemberton in 2021. Open front nine with an island-green par-4 8th, tight wooded back, Mount Currie overhead. Relaxed local's round down the road from Big Sky.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "Canada"
+        }
+      ],
+      "ghin_course_names": [
+        "SUNSTONE GOLF CLUB"
+      ],
+      "images": []
+    },
+    {
+      "id": "baylands",
+      "name": "Baylands",
+      "tier": "runofmill",
+      "location": "Palo Alto, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Decent links-style Bay Area public. Wind is the defense.",
+      "tags": [],
+      "ghin_course_names": [
+        "Baylands GL"
+      ],
+      "images": []
+    },
+    {
+      "id": "metropolitan",
+      "name": "Metropolitan",
+      "tier": "runofmill",
+      "location": "Oakland, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Decent East Bay public. Holes work; nothing memorable.",
+      "tags": [],
+      "ghin_course_names": [
+        "Metropolitan GL"
+      ],
+      "images": []
+    },
+    {
+      "id": "baytowne-sandestin",
+      "name": "Baytowne (Sandestin)",
+      "tier": "runofmill",
+      "location": "Miramar Beach, FL",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Average Destin resort track. Step below Raven on the same property.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "foxtail-golf-club",
+      "name": "Foxtail Golf Club",
+      "short_name": "Foxtail",
+      "tier": "runofmill",
+      "location": "Rohnert Park, CA",
+      "country": "United States",
+      "details": "Bob Baldock (South 1963) / Gary Roger Baird (North 1974)",
+      "architects": [
+        "Bob Baldock",
+        "Gary Roger Baird"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$43–56",
+        "note": "weekday · South $43, North $56; weekends $55–76"
+      },
+      "note": "The City of Rohnert Park's 36-hole muni, formerly Mountain Shadows, now run by CourseCo. South is Baldock's shorter par-71; North is Baird's par-72, rebuilt by Knott and Linn in 2003, and plays as a real test (slope 131). Reviews like the layout more than the turf — fairways go bare, bunkers get weedy, and the pace crawls. Played August 22, 2026.",
+      "tags": [],
+      "ghin_course_names": [
+        "Foxtail GC - North"
+      ],
+      "images": []
+    },
+    {
+      "id": "moffett-field",
+      "name": "Moffett Field",
+      "tier": "runofmill",
+      "location": "Mountain View, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Decent South Bay public on military land. Flat, fair, forgettable.",
+      "tags": [],
+      "ghin_course_names": [
+        "Moffett Field (GC at)"
+      ],
+      "images": []
+    },
+    {
+      "id": "poplar-creek",
+      "name": "Poplar Creek",
+      "tier": "runofmill",
+      "location": "San Mateo, CA",
+      "country": "United States",
+      "details": "Steve Halsey 2000 redesign · opened 1933",
+      "architects": [
+        "Steve Halsey"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$47",
+        "note": "weekday · $64 weekend; 9-hole early back nine $29"
+      },
+      "note": "San Mateo's bayfront muni, built in 1933 as a Depression jobs project and rebuilt by Steve Halsey in 2000. Short and busy — par 70, about 6,000 yards, slope 115, more than 75,000 rounds a year. Fine on a weekday, worn when it's dry, slow when it's packed. You played 9 holes on November 14, 2026.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "rooster-run",
+      "name": "Rooster Run",
+      "tier": "runofmill",
+      "location": "Petaluma, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Sonoma daily-fee. Open, windy, treeless. Affordable.",
+      "tags": [],
+      "ghin_course_names": [
+        "Rooster Run GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "sun-hills",
+      "name": "Sun Hills",
+      "tier": "runofmill",
+      "location": "Layton, UT",
+      "country": "United States",
+      "details": "Bruce Summerhays 1996",
+      "architects": [
+        "Bruce Summerhays"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$36",
+        "note": "walking"
+      },
+      "note": "Links-style Davis County daily-fee over the East Layton foothills, designed by Champions Tour winner Bruce Summerhays. Cheap and friendly; slope 116.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "sharp-park",
+      "name": "Sharp Park",
+      "tier": "runofmill",
+      "location": "Pacifica, CA",
+      "country": "United States",
+      "details": "Alister MacKenzie 1932",
+      "architects": [
+        "Alister MacKenzie"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$79",
+        "note": "weekday · $63 with SF/Pacifica resident card"
+      },
+      "note": "MacKenzie's seaside muni for San Francisco, and the pedigree is the whole story. Storms took the beachfront holes in the early 1940s, a seawall went up, and Jack Fleming routed replacement holes across Highway 1. Decades of red-legged frog and garter snake lawsuits followed. Your verdict: a bad course in bad shape. History doesn't fix the turf.",
+      "tags": [],
+      "ghin_course_names": [
+        "Sharp Park GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "jebel-ali",
+      "name": "Jebel Ali",
+      "tier": "runofmill",
+      "location": "Dubai, UAE",
+      "country": "United Arab Emirates",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "9-hole resort course in Dubai. Novelty value primarily.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "UAE"
+        },
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "the-homestead",
+      "name": "The Homestead",
+      "tier": "runofmill",
+      "location": "Lakewood, CO",
+      "country": "United States",
+      "details": "Par 65",
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Par-65 executive in Lakewood with real elevation change and good conditions. More of a round than the short courses below it.",
+      "tags": [],
+      "ghin_course_names": [
+        "Homestead Golf Course"
+      ],
+      "images": []
+    },
+    {
+      "id": "fleming-9-harding-park",
+      "name": "Fleming 9 (Harding Park)",
+      "short_name": "Fleming 9",
+      "tier": "munis",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": "Jack Fleming 1961 · Par 30",
+      "architects": [
+        "Jack Fleming"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$56",
+        "note": "9 holes"
+      },
+      "note": "Executive nine tucked inside Harding — six par-3s, three par-4s. Named for MacKenzie protégé and longtime SF muni keeper Jack Fleming; greens rebuilt in the 2000s restoration. Home of First Tee SF.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [
+        "Harding Park (TPC) GC - Fleming"
+      ],
+      "images": []
+    },
+    {
+      "id": "mill-valley",
+      "name": "Mill Valley",
+      "tier": "munis",
+      "location": "Mill Valley, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Charming community 9-holer. Local favorite, low-key.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [
+        "Mill Valley GC"
+      ],
+      "images": []
+    },
+    {
+      "id": "golden-gate-park",
+      "name": "Golden Gate Park",
+      "tier": "munis",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "SF par-3 in the park. Quick urban round.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "gleneagles-at-mclaren-park",
+      "name": "Gleneagles at McLaren Park",
+      "short_name": "Gleneagles",
+      "tier": "munis",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "details": "Jack Fleming 1962",
+      "architects": [
+        "Jack Fleming"
+      ],
+      "current_top100": false,
+      "price": {
+        "amount": "$41",
+        "note": "weekday 9 holes · $46 weekend; $36 with SF golf card"
+      },
+      "note": "Fleming's hillside nine, later billed as the toughest nine in America: narrow fairways, almost no flat lies, and bentgrass greens replaced after a 2010 turf failure. Slope 132 if you go around twice from the black tees. The routing is the interesting part. The turf is not — bare fairways, gopher holes, years of neglect. You didn't like it. Played April 15, 2024.",
+      "tags": [
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "lake-hawea",
+      "name": "Lake Hawea",
+      "tier": "munis",
+      "location": "Otago, New Zealand",
+      "country": "New Zealand",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Casual NZ 9-holer near Wanaka. Setting beats the course.",
+      "tags": [
+        {
+          "kind": "international",
+          "label": "New Zealand"
+        },
+        {
+          "kind": "9hole",
+          "label": "9 Holes"
+        }
+      ],
+      "ghin_course_names": [],
+      "images": []
+    },
+    {
+      "id": "foothills-par-3",
+      "name": "Foothills Par 3",
+      "tier": "munis",
+      "location": "Lakewood, CO",
+      "country": "United States",
+      "details": null,
+      "architects": [],
+      "current_top100": false,
+      "price": null,
+      "note": "Denver par-3. Wedge work.",
+      "tags": [],
+      "ghin_course_names": [],
+      "images": []
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "brora-golf-club",
+    "name": "Brora Golf Club",
+    "location": "Brora, Sutherland, Scotland",
+    "country": "Scotland",
+    "details": "James Braid 1924",
+    "why": "Classic Highlands Braid links, easy to get on, with Royal Dornoch about 20 minutes south. Peter Thomson called it \"the most natural links course in the world.\" Sheep and cattle still graze it, and small electric fences ring the greens.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "£180 May–Sep (≈ US$236); £90 twilight from 3 pm (≈ US$118). 2026 visitor rates."
+      },
+      {
+        "label": "Booking",
+        "html": "Online up to 182 days out at <a href=\"https://www.broragolfclub.co.uk/green_fees_and_booking\" target=\"_blank\" rel=\"noopener\">broragolfclub.co.uk</a>. Members-only Nov 16 to Feb 28."
+      }
+    ],
+    "added": "2026-10-22",
+    "added_via": "a LinksGems Instagram post",
+    "tags": [
+      {
+        "kind": "international",
+        "label": "Scotland"
+      },
+      {
+        "kind": "formerly",
+        "label": "Links"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "g-ra-kadan-fuji-golf",
+    "name": "Gōra Kadan Fuji Golf",
+    "location": "Oyama, Shizuoka, Japan",
+    "country": "Japan",
+    "details": "Rokuzo Asami 1960",
+    "why": "Two 18s on Mt. Fuji's eastern foothills, at 850–900 m in red pine forest, with Fuji views from the tees, clubhouse, and dining room. Onsen in the locker rooms. The visitor course is Kagosaka; the Fuji Course is members-only.",
+    "facts": [
+      {
+        "label": "Booking",
+        "html": "<a href=\"https://golf-in-japan.com/courses/shizuoka/gora-kadan-fuji-golf\" target=\"_blank\" rel=\"noopener\">Golf In Japan</a> day trips from Tokyo, from ¥27,500 per person (≈ US$173). Includes transport, green fee, and cart."
+      },
+      {
+        "label": "Access",
+        "html": "About 13 km from Gotemba IC on the Tomei Expressway"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": "a TikTok by @the.orange.home",
+    "tags": [
+      {
+        "kind": "international",
+        "label": "Japan"
+      },
+      {
+        "kind": "formerly",
+        "label": "Fuji Views"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "woo-jeong-hills-country-club",
+    "name": "Woo Jeong Hills Country Club",
+    "location": "Cheonan, South Chungcheong, South Korea",
+    "country": "South Korea",
+    "details": "Perry O. Dye 1993",
+    "why": "A Korea top 5: #5 on Golf Digest Korea's Best 50 and #5 in Golf Magazine Korea (2025–26). Home of the Kolon Korea Open for about two decades, including Rickie Fowler's first pro win in 2011, and host of the first DP World Tour Genesis Championship in October 2025. Dye Designs rebuilt all 18 greens in 2025. Island-green par-3 13th, water on 16 holes. Sister club to La Vie est Belle, where your first 18 was played.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "Non-member ₩210,000 weekday / ₩260,000 weekend, plus cart ₩80,000 and caddie ₩150,000 per team. About US$199 / US$236 per person in a foursome. Rental set ₩60,000."
+      },
+      {
+        "label": "Booking",
+        "html": "Members club run by Greennarae (Kolon Group). A member has to book, online or at 041-559-6660, so the realistic route is a Korean member or friend."
+      },
+      {
+        "label": "Access",
+        "html": "About 90 min by car from Seoul, or about 35 min by KTX to Cheonan-Asan plus a taxi"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": null,
+    "tags": [
+      {
+        "kind": "international",
+        "label": "South Korea"
+      },
+      {
+        "kind": "top100",
+        "label": "Korea Top 5"
+      },
+      {
+        "kind": "private",
+        "label": "Members Only"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "cape-kidnappers",
+    "name": "Cape Kidnappers",
+    "location": "Te Awanga, Hawke's Bay, New Zealand",
+    "country": "New Zealand",
+    "details": "Tom Doak 2004",
+    "why": "Doak's clifftop routing on a sheep and cattle station, with fingers of fairway running out to 150-metre drops into Hawke's Bay. #65 in GOLF's World Top 100 (2025–26) and #98 world, #5 in New Zealand on Top100golfcourses. Hosted the PGA Tour's Kiwi Challenge in 2008–09; Doak rebuilt the greens and regrassed the fairways in 2022.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "NZ$975 international, high season Oct 1, 2026 to Apr 30, 2027 (≈ US$533). Cart NZ$50, caddie NZ$185."
+      },
+      {
+        "label": "Booking",
+        "html": "Public resort golf, booked through <a href=\"https://www.robertsonlodges.com/the-lodges/cape-kidnappers/explore/golf\" target=\"_blank\" rel=\"noopener\">Robertson Lodges</a>. Robertson family-owned; Rosewood has run the lodge since Dec 2023, and its Stay and Play rate includes unlimited golf."
+      },
+      {
+        "label": "Access",
+        "html": "About 30 min by car from Napier and Hastings"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": null,
+    "tags": [
+      {
+        "kind": "international",
+        "label": "New Zealand"
+      },
+      {
+        "kind": "top100",
+        "label": "World Top 100 #65"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "pasatiempo-golf-club",
+    "name": "Pasatiempo Golf Club",
+    "location": "Santa Cruz, CA",
+    "country": "United States",
+    "details": "Alister MacKenzie 1929 · Doak/Urbina renovation 2024",
+    "why": "MacKenzie's own favorite; he lived beside the 6th fairway. Golf Digest 2025–26: #93 in America's 100 Greatest, #15 Public, #14 in California. A real MacKenzie you can just book, and it would be your sixth.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "$465 walking, $515 riding. One published rate, no resident discount."
+      },
+      {
+        "label": "Booking",
+        "html": "Semi-private. Public times open 7 days ahead; <a href=\"https://pasatiempo.com/golf/rates\" target=\"_blank\" rel=\"noopener\">priority times</a> go up to 365 days ahead for a $50 per golfer fee. Members hold some early weekend slots."
+      },
+      {
+        "label": "Access",
+        "html": "About 75 miles from SF, roughly 1.5 hours by car"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": null,
+    "tags": [
+      {
+        "kind": "international",
+        "label": "United States"
+      },
+      {
+        "kind": "top100",
+        "label": "Top 100 #93"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "bandon-dunes",
+    "name": "Bandon Dunes",
+    "location": "Bandon, OR",
+    "country": "United States",
+    "details": "David McLay Kidd 1999 · Bandon Dunes Golf Resort",
+    "why": "The course that started America's best golf resort: #44 in Golf Digest's America's 100 Greatest and #7 Public (2025–26). The resort adds Doak's Pacific Dunes (#23, #2 Public), Bandon Trails (#61), Old Macdonald (#81), Sheep Ranch, and the Preserve and Shorty's short courses. Walking only.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "Day guests $425 Jun–Sep ($180–390 other months); premium day-guest rate $475 for times booked 21+ days ahead. Resort guests $375 in summer."
+      },
+      {
+        "label": "Booking",
+        "html": "By phone (855-220-6710) or the <a href=\"https://bandondunesgolf.com/golf/bandon-dunes-green-fees/\" target=\"_blank\" rel=\"noopener\">trip planner</a>. Lodging for late 2028 goes by lottery; day guests can request golf-only times Apr–mid-Nov, after 10 a.m."
+      },
+      {
+        "label": "Access",
+        "html": "United flies SFO to North Bend (OTH), about 35 minutes from the resort"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": null,
+    "tags": [
+      {
+        "kind": "international",
+        "label": "United States"
+      },
+      {
+        "kind": "top100",
+        "label": "Top 100 #44"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "torrey-pines-south",
+    "name": "Torrey Pines (South)",
+    "location": "La Jolla, San Diego, CA",
+    "country": "United States",
+    "details": "William F. Bell 1957 · Rees Jones redesign",
+    "why": "The muni with major credentials: U.S. Open host in 2008 and 2021, on clifftops over the Pacific. #40 in Golf Digest's 100 Greatest Public and #26 in California; Golfweek 2025 has it T-44 public and #4 in California. 7,802 yards and slope 148 from the tips.",
+    "facts": [
+      {
+        "label": "Fees",
+        "html": "Non-resident $258 Mon–Thu, $322 Fri–Sun (2026), plus a $50 per player booking fee. Cart $48."
+      },
+      {
+        "label": "Booking",
+        "html": "Non-residents book online up to 90 days out; times release at 7 p.m. daily. Max 2 times / 8 players per day; player of record must play. Day-of virtual waitlist on site."
+      },
+      {
+        "label": "Access",
+        "html": "About 1.5 hours SFO–SAN, then about 25 minutes north by car"
+      }
+    ],
+    "added": "2026-11-24",
+    "added_via": null,
+    "tags": [
+      {
+        "kind": "international",
+        "label": "United States"
+      },
+      {
+        "kind": "major",
+        "label": "U.S. Open Host"
+      }
+    ],
+    "images": []
+  }
+]

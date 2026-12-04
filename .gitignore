@@ -1,0 +1,9 @@
+# Local secrets — never commit
+.env
+
+# Local GHIN database (the public export lives in golf-ledger/data/ghin.json)
+data/*.db
+data/*.db-*
+
+__pycache__/
+.DS_Store

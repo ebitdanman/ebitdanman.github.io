@@ -1,0 +1,342 @@
+{
+  "categories": [
+    {
+      "id": "clubs",
+      "title": "Clubs"
+    },
+    {
+      "id": "bags",
+      "title": "Bags"
+    },
+    {
+      "id": "apparel",
+      "title": "Apparel"
+    },
+    {
+      "id": "shoes",
+      "title": "Shoes"
+    },
+    {
+      "id": "balls",
+      "title": "Balls"
+    },
+    {
+      "id": "gloves",
+      "title": "Gloves"
+    },
+    {
+      "id": "accessories",
+      "title": "Accessories"
+    }
+  ],
+  "items": [
+    {
+      "name": "Callaway Rogue Driver",
+      "category": "clubs",
+      "detail": "10.5 deg, Regular graphite, Left Hand",
+      "store": "eBay (seller: globalgolf)",
+      "date": "2023-01-07",
+      "price": 129.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/callaway-rogue-driver-105-lh.webp"
+    },
+    {
+      "name": "TaylorMade SIM MAX D 3 Wood",
+      "category": "clubs",
+      "detail": "3 Wood 16 deg, Regular UST Mamiya Helium 5, Left Hand",
+      "store": "eBay (seller: globalgolf)",
+      "date": "2023-03-20",
+      "price": 62.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/taylormade-sim-max-d-3-wood-lh.webp"
+    },
+    {
+      "name": "Callaway Paradym Ai Smoke Max Fairway Wood",
+      "category": "clubs",
+      "detail": "7 Wood, Left Hand, Regular flex",
+      "store": "DICK'S Sporting Goods",
+      "date": "2024-12-06",
+      "price": 299.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/callaway-paradym-ai-smoke-max-fairway-7w-lh.webp"
+    },
+    {
+      "name": "Callaway Paradym X Hybrid",
+      "category": "clubs",
+      "detail": "3 Hybrid, Left Hand, Regular flex",
+      "store": "DICK'S Sporting Goods",
+      "date": "2025-11-28",
+      "price": 139.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/callaway-paradym-x-hybrid-3h-lh.webp"
+    },
+    {
+      "name": "TaylorMade Stealth Irons",
+      "category": "clubs",
+      "detail": "5-PW, AW (7 irons), Left handed, Regular flex",
+      "store": "Curated",
+      "date": "2025-02-14",
+      "price": 539.97,
+      "qty": 1,
+      "status": "active",
+      "image": "images/taylormade-stealth-irons-lh-5-pw-aw.webp"
+    },
+    {
+      "name": "Callaway JAWS Full Toe Wedge",
+      "category": "clubs",
+      "detail": "54 deg / 12 deg bounce, Left handed, Regular flex, Steel · Chrome",
+      "store": "Curated",
+      "date": "2025-02-14",
+      "price": 76.76,
+      "qty": 1,
+      "status": "active",
+      "image": "images/callaway-jaws-full-toe-wedge-54-chrome-lh.webp"
+    },
+    {
+      "name": "TaylorMade Milled Grind 2 Wedge",
+      "category": "clubs",
+      "detail": "60 deg / 10 bounce, Dynamic Gold, Left Hand · Chrome",
+      "store": "eBay (seller: mikesgolfoutlet)",
+      "date": "2023-08-30",
+      "price": 64.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/taylormade-milled-grind-2-wedge-60-chrome-lh.webp"
+    },
+    {
+      "name": "Ping G Le3 Fetch Putter",
+      "category": "clubs",
+      "detail": "33 in, Left Hand · Slate",
+      "store": "PGA Tour Superstore, East Palo Alto",
+      "date": "2024-08-24",
+      "price": 229.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/ping-g-le3-fetch-putter-lh.webp"
+    },
+    {
+      "name": "TaylorMade SIM 2 MAX Fairway Wood",
+      "category": "clubs",
+      "detail": "5 Wood 18 deg, Left Hand, Regular flex",
+      "store": "eBay (seller: globalgolf)",
+      "date": "2023-12-29",
+      "price": 59.99,
+      "qty": 1,
+      "status": "inactive",
+      "image": "images/taylormade-sim2-max-5-wood-lh.webp"
+    },
+    {
+      "name": "Callaway Big Bertha 4 Hybrid",
+      "category": "clubs",
+      "detail": "4 Hybrid (2019), Graphite Regular, Left Hand",
+      "store": "eBay (seller: callawaygolfpreowned)",
+      "date": "2023-10-26",
+      "price": 72.89,
+      "qty": 1,
+      "status": "inactive",
+      "image": "images/callaway-big-bertha-4-hybrid-2019-lh.webp"
+    },
+    {
+      "name": "Callaway Big Bertha Irons",
+      "category": "clubs",
+      "detail": "4-PW (2008), Regular flex, Left Hand",
+      "store": "eBay (seller: equinox-lootz)",
+      "date": "2023-01-04",
+      "price": 167.64,
+      "qty": 1,
+      "status": "inactive",
+      "image": "images/callaway-big-bertha-irons-2008-4-pw-lh.webp"
+    },
+    {
+      "name": "Pinemeadow Black Zinc Putter",
+      "category": "clubs",
+      "detail": "34 in, Left Hand · Black",
+      "store": "Amazon",
+      "date": "2023-01-04",
+      "price": 31.17,
+      "qty": 1,
+      "status": "inactive",
+      "image": "images/pinemeadow-black-zinc-putter-lh.webp"
+    },
+    {
+      "name": "TaylorMade 2023 Pro Stand Bag",
+      "category": "bags",
+      "detail": "Stand bag · Navy/Red",
+      "store": null,
+      "date": "2023-10-24",
+      "price": 199.99,
+      "qty": 1,
+      "status": "active",
+      "image": "images/taylormade-2023-pro-stand-bag-navy-red.webp"
+    },
+    {
+      "name": "Sunday Golf Lightweight Stand Bag",
+      "category": "bags",
+      "detail": "Pitch-and-putt stand bag, 31.5 in · Black",
+      "store": "Amazon",
+      "date": "2023-01-30",
+      "price": 79.99,
+      "qty": 1,
+      "status": "inactive",
+      "image": "images/sunday-golf-lightweight-stand-bag.webp"
+    },
+    {
+      "name": "Malbon x adidas Go-To Utility DWR Full Zip Jacket",
+      "category": "apparel",
+      "detail": "L · Black",
+      "store": "Malbon Golf",
+      "date": "2025-11-24",
+      "price": 94.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/malbon-adidas-go-to-utility-jacket-black.webp"
+    },
+    {
+      "name": "Malbon Jovis Solid Polo",
+      "category": "apparel",
+      "detail": "L · Kelly Green",
+      "store": "Malbon Golf",
+      "date": "2025-11-24",
+      "price": 76.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/malbon-jovis-solid-polo-kelly-green.webp"
+    },
+    {
+      "name": "Malbon x adidas Go-To Utility DWR Full Zip Jacket",
+      "category": "apparel",
+      "detail": "L · Collegiate Navy",
+      "store": "Malbon Golf",
+      "date": "2024-12-02",
+      "price": 109.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/malbon-adidas-go-to-utility-jacket-navy.webp"
+    },
+    {
+      "name": "Malbon Aspen Jacket",
+      "category": "apparel",
+      "detail": "XL · Forest/Ivory",
+      "store": "Malbon Golf",
+      "date": "2024-07-26",
+      "price": 158.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/malbon-aspen-jacket-forest-ivory.webp"
+    },
+    {
+      "name": "Malbon x Waste Management Nylon Popover Jacket",
+      "category": "apparel",
+      "detail": "L · Dark Green",
+      "store": "Malbon Golf",
+      "date": "2024-07-26",
+      "price": 130.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/malbon-nylon-popover-jacket-dark-green.webp"
+    },
+    {
+      "name": "FootJoy Men's Traditions Saddle Golf Shoes (Previous Season)",
+      "category": "shoes",
+      "detail": "11 Wide (2E) · White",
+      "store": "DICK'S Sporting Goods",
+      "date": "2026-09-17",
+      "price": 119.99,
+      "qty": 1,
+      "status": null,
+      "image": "images/footjoy-traditions-saddle-white-11-wide.webp"
+    },
+    {
+      "name": "New Balance 550 Golf",
+      "category": "shoes",
+      "detail": "12 · White/Green",
+      "store": "Malbon Golf",
+      "date": "2025-01-12",
+      "price": 140.0,
+      "qty": 1,
+      "status": null,
+      "image": "images/new-balance-550-golf-white-green.webp"
+    },
+    {
+      "name": "Titleist Pro V1 2021, 96-ball Bag, Near Mint (4A)",
+      "category": "balls",
+      "detail": "96 balls · White",
+      "store": "LostGolfBalls.com",
+      "date": "2026-09-01",
+      "price": 119.94,
+      "qty": 1,
+      "status": null,
+      "image": "images/lostgolfballs-titleist-pro-v1-2021-96-bag.webp"
+    },
+    {
+      "name": "TaylorMade TP5x (2023 & Prior), 96-ball Bucket, Near Mint (4A)",
+      "category": "balls",
+      "detail": "96 balls · White",
+      "store": "LostGolfBalls.com",
+      "date": "2025-11-22",
+      "price": 107.93,
+      "qty": 1,
+      "status": null,
+      "image": "images/lostgolfballs-taylormade-tp5x-96-bucket.webp"
+    },
+    {
+      "name": "Titleist Pro V1 2018, 48-ball Bucket, Near Mint (4A)",
+      "category": "balls",
+      "detail": "48 balls per bucket (96 total) · White",
+      "store": "LostGolfBalls.com",
+      "date": "2024-11-29",
+      "price": 56.97,
+      "qty": 2,
+      "status": null,
+      "image": "images/lostgolfballs-titleist-pro-v1-2018-48-bucket-x2.webp"
+    },
+    {
+      "name": "Vice Golf Pure Cadet Golf Glove",
+      "category": "gloves",
+      "detail": "ML, RH (as listed in the email) · White",
+      "store": "TikTok Shop (seller: Vice Golf)",
+      "date": "2025-11-22",
+      "price": 19.99,
+      "qty": 1,
+      "status": null,
+      "image": "images/vice-pure-cadet-glove-white.webp"
+    },
+    {
+      "name": "Vice Golf Pure Eden Green 2025 Glove",
+      "category": "gloves",
+      "detail": "ML, RH (as listed in the email) · Eden Green",
+      "store": "TikTok Shop (seller: Vice Golf)",
+      "date": "2025-11-22",
+      "price": 23.99,
+      "qty": 1,
+      "status": null,
+      "image": null
+    },
+    {
+      "name": "Vice Golf Pure Magnet Golf Glove",
+      "category": "gloves",
+      "detail": "ML, RH (as listed in the email) · Magnet",
+      "store": "TikTok Shop (seller: Vice Golf)",
+      "date": "2025-11-22",
+      "price": 23.99,
+      "qty": 1,
+      "status": null,
+      "image": null
+    },
+    {
+      "name": "Golf Tees - Durable, USGA approved (Pack of 10, 120 pcs)",
+      "category": "accessories",
+      "detail": "Pack of 10 (120 pcs)",
+      "store": "TikTok Shop (seller: VAGUYGY SHOP)",
+      "date": "2025-10-27",
+      "price": 18.99,
+      "qty": 1,
+      "status": null,
+      "image": null
+    }
+  ]
+}
