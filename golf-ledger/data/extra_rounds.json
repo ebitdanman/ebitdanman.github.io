@@ -1,5 +1,16 @@
 [
   {
+    "date_played": "2026-10-29",
+    "course": "the-institute",
+    "tee_name": null,
+    "score": 91,
+    "holes_played": 18,
+    "course_rating": null,
+    "slope_rating": null,
+    "differential": null,
+    "source": "Not in GHIN: The Institute isn't a GHIN-registered course"
+  },
+  {
     "date_played": "2025-12-22",
     "course": "fox-hollow",
     "tee_name": "Blue",
