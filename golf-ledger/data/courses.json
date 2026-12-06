@@ -1136,6 +1136,25 @@
       "images": []
     },
     {
+      "id": "monarch-bay-tony-lema",
+      "name": "Monarch Bay (Tony Lema)",
+      "tier": "runofmill",
+      "location": "San Leandro, CA",
+      "country": "United States",
+      "details": null,
+      "architects": [
+        "John Harbottle"
+      ],
+      "current_top100": false,
+      "price": null,
+      "note": null,
+      "tags": [],
+      "ghin_course_names": [
+        "Monarch Bay GC - Tony Lema"
+      ],
+      "images": []
+    },
+    {
       "id": "metropolitan",
       "name": "Metropolitan",
       "tier": "runofmill",
